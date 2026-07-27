@@ -1,23 +1,775 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Surya Jith (Su) — Freelance Graphic Designer & MCA Student from Kerala, India. Specializing in branding, thumbnail design, UI/UX, and social media graphics." />
-    <meta name="keywords" content="Surya Jith, graphic designer, freelance designer, Kerala, branding, UI design, thumbnail design, logo design, social media design" />
-    <meta name="author" content="Surya Jith" />
-    <meta name="theme-color" content="#0B0B0B" />
-    <meta property="og:title" content="Surya Jith | Freelance Graphic Designer & MCA Student" />
-    <meta property="og:description" content="Creating clean, bold, and visually appealing designs that help brands stand out." />
-    <meta property="og:type" content="website" />
-    <title>Surya Jith | Freelance Graphic Designer & MCA Student</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-CZRKUlfV.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CzgUR50C.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Surya Jith — Award-winning Graphic Designer specializing in brand identity, poster design, social media campaigns, and creative direction. Based in Kerala, India.">
+    <meta name="keywords"
+        content="Surya Jith, Graphic Designer, Brand Identity, Logo Design, Poster Design, Social Media Design, Creative Direction, Kerala, India">
+    <meta name="author" content="Surya Jith">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Surya Jith — Graphic Designer & Visual Storyteller">
+    <meta property="og:description"
+        content="I create impactful visual identities, posters, social media campaigns, branding systems, and digital experiences.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#050505">
+    <title>Surya Jith — Graphic Designer & Visual Storyteller</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-logo">SJ</div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <div class="loader-text">Loading Experience</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Floating Background Elements -->
+    <div class="bg-elements">
+        <div class="bg-circle bg-circle-1"></div>
+        <div class="bg-circle bg-circle-2"></div>
+        <div class="bg-circle bg-circle-3"></div>
+        <div class="bg-glow bg-glow-1"></div>
+        <div class="bg-glow bg-glow-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Surya Jith Home">
+                <span class="logo-text">SJ</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#work" class="nav-link" data-section="work">Work</a></li>
+                <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta magnetic-btn">
+                <span>Let's Talk</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="#home" class="mobile-link" data-index="01">Home</a></li>
+                <li><a href="#about" class="mobile-link" data-index="02">About</a></li>
+                <li><a href="#work" class="mobile-link" data-index="03">Work</a></li>
+                <li><a href="#services" class="mobile-link" data-index="04">Services</a></li>
+                <li><a href="#skills" class="mobile-link" data-index="05">Skills</a></li>
+                <li><a href="#contact" class="mobile-link" data-index="06">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-footer">
+                <a href="mailto:suryajithb3000@gmail.com">suryajithb3000@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <div class="hero-tag reveal-up">
+                            <span class="tag-line"></span>
+                            <span>Hello, I'm</span>
+                        </div>
+                        <h1 class="hero-title">
+                            <span class="title-line reveal-up"><span>SURYA</span></span>
+                            <span class="title-line reveal-up"><span>JITH</span></span>
+                        </h1>
+                        <div class="hero-subtitle reveal-up">
+                            <span class="subtitle-role active">Graphic Designer</span>
+                            <span class="subtitle-divider">•</span>
+                            <span class="subtitle-role">Visual Storyteller</span>
+                            <span class="subtitle-divider">•</span>
+                            <span class="subtitle-role">Creative Designer</span>
+                        </div>
+                        <p class="hero-description reveal-up">
+                            I create impactful visual identities, posters, social media campaigns, branding systems, and
+                            digital experiences that combine creativity with strategy.
+                        </p>
+                        <div class="hero-buttons reveal-up">
+                            <a href="#work" class="btn btn-primary magnetic-btn">
+                                <span>View My Work</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                            <a href="public/assets/MyPortfolio.pdf" download="MyPortfolio.pdf"
+                                class="btn btn-outline magnetic-btn">
+                                <span>Download Portfolio</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="hero-stats reveal-up">
+                            <div class="stat">
+                                <span class="stat-number" data-count="100">0</span><span class="stat-plus">+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <span class="stat-icon">✦</span>
+                                <span class="stat-label">Creative Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image reveal-scale">
+                        <div class="hero-image-wrapper">
+                            <div class="hero-image-glow"></div>
+                            <div class="hero-image-frame">
+                                <img src="assets/portrait.png" alt="Surya Jith - Graphic Designer" loading="eager"
+                                    width="600" height="700">
+                            </div>
+                            <div class="hero-particles">
+                                <span></span><span></span><span></span>
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="hero-geometric">
+                                <div class="geo-shape geo-1"></div>
+                                <div class="geo-shape geo-2"></div>
+                                <div class="geo-shape geo-3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator reveal-up">
+                <div class="scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-image reveal-left">
+                        <div class="about-image-wrapper">
+                            <div class="about-image-glow"></div>
+                            <img src="assets/potrait1.png" alt="Surya Jith Portrait" loading="lazy" width="500"
+                                height="600">
+                            <div class="about-image-border"></div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <div class="section-label reveal-up">
+                            <span class="label-line"></span>
+                            <span>Who I Am</span>
+                        </div>
+                        <h2 class="section-title reveal-up">About Me</h2>
+                        <p class="about-text reveal-up">
+                            I'm a passionate graphic designer from Kerala, India, focused on creating memorable visual
+                            experiences through branding, posters, social media content, thumbnails, typography, and
+                            digital design. My goal is to build visuals that are clean, modern, and emotionally
+                            engaging.
+                        </p>
+                        <div class="about-cards reveal-up">
+                            <div class="about-card">
+                                <div class="about-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.5">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                                        <path d="M3 9h18M9 21V9" />
+                                    </svg>
+                                </div>
+                                <span>Graphic Design</span>
+                            </div>
+                            <div class="about-card">
+                                <div class="about-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.5">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                                    </svg>
+                                </div>
+                                <span>Brand Identity</span>
+                            </div>
+                            <div class="about-card">
+                                <div class="about-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.5">
+                                        <rect x="2" y="2" width="20" height="20" rx="5" />
+                                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01" />
+                                    </svg>
+                                </div>
+                                <span>Social Media Design</span>
+                            </div>
+                            <div class="about-card">
+                                <div class="about-card-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.5">
+                                        <path
+                                            d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2zM22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" />
+                                    </svg>
+                                </div>
+                                <span>Creative Direction</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section class="section work" id="work">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        <span>Portfolio</span>
+                    </div>
+                    <h2 class="section-title section-title-large reveal-up">Selected Work</h2>
+                    <p class="section-subtitle reveal-up">A curated collection of my finest design projects</p>
+                </div>
+                <div class="work-grid">
+                    <div class="work-card reveal-up" data-category="Brand Identity">
+                        <div class="work-card-image">
+                            <img src="assets/brand_identity.png" alt="Brand Identity Project" loading="lazy" width="600"
+                                height="400">
+                            <div class="work-card-overlay">
+                                <div class="work-card-arrow">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-card-info">
+                            <span class="work-card-category">Brand & Event Identity</span>
+                            <h3 class="work-card-title">Luxe Brand System</h3>
+                            <p class="work-card-desc">Complete branding solutions for businesses, events, and
+                                experiences.</p>
+                        </div>
+                    </div>
+                    <div class="work-card reveal-up" data-category="Poster Design">
+                        <div class="work-card-image">
+                            <img src="assets/poster_design.png" alt="Poster Design Project" loading="lazy" width="600"
+                                height="400">
+                            <div class="work-card-overlay">
+                                <div class="work-card-arrow">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-card-info">
+                            <span class="work-card-category">Poster Design</span>
+                            <h3 class="work-card-title">Editorial Posters</h3>
+                            <p class="work-card-desc">Typography-driven poster series with bold visual storytelling</p>
+                        </div>
+                    </div>
+                    <div class="work-card reveal-up" data-category="Logo Design">
+                        <div class="work-card-image">
+                            <img src="assets/logo_design.png" alt="Logo Design Project" loading="lazy" width="600"
+                                height="400">
+                            <div class="work-card-overlay">
+                                <div class="work-card-arrow">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-card-info">
+                            <span class="work-card-category">Logo Design</span>
+                            <h3 class="work-card-title">Minimal Mark Collection</h3>
+                            <p class="work-card-desc">Refined logomarks crafted for modern brands and startups</p>
+                        </div>
+                    </div>
+                    <div class="work-card reveal-up" data-category="Social Media Design">
+                        <div class="work-card-image">
+                            <img src="assets/social_media.png" alt="Social Media Design Project" loading="lazy"
+                                width="600" height="400">
+                            <div class="work-card-overlay">
+                                <div class="work-card-arrow">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-card-info">
+                            <span class="work-card-category">Social Media Design</span>
+                            <h3 class="work-card-title">Social Campaign Suite</h3>
+                            <p class="work-card-desc">Cohesive social media design systems across platforms</p>
+                        </div>
+                    </div>
+                    <div class="work-card reveal-up" data-category="YouTube Thumbnails">
+                        <div class="work-card-image">
+                            <img src="assets/thumbnails.png" alt="YouTube Thumbnails Project" loading="lazy" width="600"
+                                height="400">
+                            <div class="work-card-overlay">
+                                <div class="work-card-arrow">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-card-info">
+                            <span class="work-card-category">Printable Designs</span>
+                            <h3 class="work-card-title">Professional Print Media</h3>
+                            <p class="work-card-desc">Premium print designs crafted for lasting impact.</p>
+                        </div>
+                    </div>
+                    <div class="work-card reveal-up" data-category="Creative Campaigns">
+                        <div class="work-card-image">
+                            <img src="assets/creative_campaign.png" alt="Creative Campaign Project" loading="lazy"
+                                width="600" height="400">
+                            <div class="work-card-overlay">
+                                <div class="work-card-arrow">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="work-card-info">
+                            <span class="work-card-category">Portfolio Websites</span>
+                            <h3 class="work-card-title">Professional Online Portfolios</h3>
+                            <p class="work-card-desc">Responsive portfolio websites designed to showcase your work with
+                                style and clarity.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services" id="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        <span>What I Do</span>
+                    </div>
+                    <h2 class="section-title section-title-large reveal-up">Services</h2>
+                    <p class="section-subtitle reveal-up">Crafting visual excellence across every medium</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Brand Identity</h3>
+                        <p class="service-desc">Complete brand systems that tell your story with visual precision and
+                            emotional resonance.</p>
+                        <div class="service-number">01</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Logo Design</h3>
+                        <p class="service-desc">Distinctive logomarks and wordmarks that capture the essence of your
+                            brand.</p>
+                        <div class="service-number">02</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                <path d="M8 21h8M12 17v4" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Poster Design</h3>
+                        <p class="service-desc">Eye-catching posters that combine bold typography with powerful imagery.
+                        </p>
+                        <div class="service-number">03</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Social Media Design</h3>
+                        <p class="service-desc">Scroll-stopping social content that builds engagement and brand
+                            recognition.</p>
+                        <div class="service-number">04</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polygon points="23 7 16 12 23 17 23 7" />
+                                <rect x="1" y="5" width="15" height="14" rx="2" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Thumbnail Design</h3>
+                        <p class="service-desc">High-converting thumbnails designed to maximize clicks and viewer
+                            retention.</p>
+                        <div class="service-number">05</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="3" y="3" width="18" height="18" rx="2" />
+                                <path d="M3 9h18M9 21V9" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">UI Design</h3>
+                        <p class="service-desc">Clean, intuitive interfaces that deliver exceptional digital
+                            experiences.</p>
+                        <div class="service-number">06</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Print Design</h3>
+                        <p class="service-desc">Premium print materials from business cards to large-format displays.
+                        </p>
+                        <div class="service-number">07</div>
+                    </div>
+                    <div class="service-card reveal-up">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Marketing Creatives</h3>
+                        <p class="service-desc">Compelling marketing visuals that drive conversions and brand awareness.
+                        </p>
+                        <div class="service-number">08</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills" id="skills">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        <span>Expertise</span>
+                    </div>
+                    <h2 class="section-title section-title-large reveal-up">Skills & Tools</h2>
+                    <p class="section-subtitle reveal-up">The creative arsenal behind every project</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <rect x="2" y="2" width="20" height="20" rx="3" />
+                                <path d="M7 7h4v4H7zM13 7h4v4h-4zM7 13h4v4H7zM13 13h4v4h-4z" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">Adobe Photoshop</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                <path d="M2 17l10 5 10-5" />
+                                <path d="M2 12l10 5 10-5" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">Adobe Illustrator</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">Adobe Lightroom</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <polygon points="23 7 16 12 23 17 23 7" />
+                                <rect x="1" y="5" width="15" height="14" rx="2" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">Adobe Premiere Pro</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M8 12h8M12 8v8" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">Canva</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M5 5.5A3.5 3.5 0 018.5 2H12v7H8.5A3.5 3.5 0 015 5.5z" />
+                                <path d="M12 2h3.5a3.5 3.5 0 010 7H12V2z" />
+                                <path d="M12 12.5a3.5 3.5 0 117 0 3.5 3.5 0 01-7 0z" />
+                                <path d="M5 19.5A3.5 3.5 0 018.5 16H12v3.5a3.5 3.5 0 01-7 0z" />
+                                <path d="M5 12.5A3.5 3.5 0 018.5 9H12v7H8.5A3.5 3.5 0 015 12.5z" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">Figma</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M4 6l8 4 8-4M4 18l8-4 8 4M4 6v12M20 6v12M12 10v8" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">HTML</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <path d="M4 4h16v16H4z" />
+                                <path d="M8 8h3v8H8zM13 8h3v4h-3z" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">CSS</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal-up">
+                        <div class="skill-icon">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.2">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+                                <path d="M2 12h20" />
+                            </svg>
+                        </div>
+                        <span class="skill-name">React</span>
+                        <div class="skill-progress">
+                            <div class="skill-progress-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        <span>Get In Touch</span>
+                    </div>
+                    <h2 class="section-title section-title-large reveal-up">Let's Create Something<br>Amazing.</h2>
+                    <p class="section-subtitle reveal-up">Ready to bring your vision to life? Let's collaborate.</p>
+                </div>
+                <div class="contact-cards">
+                    <a href="mailto:suryajithb3000@gmail.com" class="contact-card reveal-up magnetic-btn"
+                        aria-label="Send email">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="M22 7l-10 7L2 7" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-info">
+                            <span class="contact-card-label">Email</span>
+                            <span class="contact-card-value">suryajithb3000@gmail.com</span>
+                        </div>
+                        <div class="contact-card-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/graphico.fy" target="_blank" rel="noopener noreferrer"
+                        class="contact-card reveal-up magnetic-btn" aria-label="Visit Instagram">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-info">
+                            <span class="contact-card-label">Instagram</span>
+                            <span class="contact-card-value">@graphico.fy</span>
+                        </div>
+                        <div class="contact-card-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/surya-jith-b-58226929b" target="_blank"
+                        rel="noopener noreferrer" class="contact-card reveal-up magnetic-btn"
+                        aria-label="Visit LinkedIn">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-info">
+                            <span class="contact-card-label">LinkedIn</span>
+                            <span class="contact-card-value">Surya Jith B</span>
+                        </div>
+                        <div class="contact-card-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="https://github.com/Suryajithb0" target="_blank" rel="noopener noreferrer"
+                        class="contact-card reveal-up magnetic-btn" aria-label="Visit GitHub">
+                        <div class="contact-card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                            </svg>
+                        </div>
+                        <div class="contact-card-info">
+                            <span class="contact-card-label">GitHub</span>
+                            <span class="contact-card-value">Suryajithb0</span>
+                        </div>
+                        <div class="contact-card-arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-logo">SJ</div>
+                <div class="footer-links">
+                    <a href="mailto:suryajithb3000@gmail.com" class="footer-link">Email</a>
+                    <a href="https://instagram.com/graphico.fy" target="_blank" rel="noopener noreferrer"
+                        class="footer-link">Instagram</a>
+                    <a href="https://www.linkedin.com/in/surya-jith-b-58226929b" target="_blank"
+                        rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+                    <a href="https://github.com/Suryajithb0" target="_blank" rel="noopener noreferrer"
+                        class="footer-link">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Surya Jith. All rights reserved.</p>
+                <button class="back-to-top magnetic-btn" id="backToTop" aria-label="Back to top">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 19V5M5 12l7-7 7 7" />
+                    </svg>
+                    <span>Top</span>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
 </html>
