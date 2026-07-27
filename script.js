@@ -8,7 +8,7 @@
 
     // ─── DOM Cache ───
     const DOM = {
-        loader: document.getElementById('loader'),
+
         cursor: document.getElementById('cursor'),
         cursorFollower: document.getElementById('cursor-follower'),
         navbar: document.getElementById('navbar'),
@@ -31,22 +31,7 @@
     let followerX = 0, followerY = 0;
     let isMobile = window.matchMedia('(hover: none) and (pointer: coarse)').matches || window.innerWidth <= 480;
 
-    // ═══════════════════════════════════════════
-    // Loading Screen
-    // ═══════════════════════════════════════════
-    function initLoader() {
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                DOM.loader.classList.add('hidden');
-                document.body.style.overflow = '';
-                initRevealAnimations();
-                animateCounters();
-            }, 2200);
-        });
 
-        // Prevent scroll during load
-        document.body.style.overflow = 'hidden';
-    }
 
     // ═══════════════════════════════════════════
     // Custom Cursor
@@ -349,7 +334,8 @@
     // Initialize Everything
     // ═══════════════════════════════════════════
     function init() {
-        initLoader();
+        initRevealAnimations();
+        animateCounters();
         initCursor();
         initMagneticButtons();
         initNavigation();
