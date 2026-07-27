@@ -1,0 +1,310 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0B0B0B;
+  --color-surface: #111111;
+  --color-surface-light: #1A1A1A;
+  --color-accent: #00E5FF;
+  --color-accent-dim: #00e5ff33;
+  --color-accent-secondary: #7B2FFF;
+  --color-accent-secondary-dim: #7b2fff33;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #64748B;
+  --color-border: #ffffff10;
+  --color-border-hover: #00e5ff4d;
+  --color-glass: #ffffff08;
+  --color-glass-hover: #ffffff10;
+
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+/* ========== BASE RESET ========== */
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #00e5ff33 #0B0B0B;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0B0B0B;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Space Grotesk', sans-serif;
+  line-height: 1.2;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+/* ========== SCROLLBAR ========== */
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0B0B0B; }
+::-webkit-scrollbar-thumb { background: #00e5ff33; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #00e5ff66; }
+::selection { background: #00e5ff33; color: #00E5FF; }
+
+/* ========== CURSOR GLOW ========== */
+
+.cursor-glow {
+  position: fixed;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.06) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease;
+}
+
+/* ========== LOADING SCREEN ========== */
+
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #0B0B0B;
+}
+
+.loading-logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #00E5FF;
+  letter-spacing: 0.1em;
+  animation: pulse-glow 1.5s ease-in-out infinite;
+}
+
+.loading-bar-container {
+  width: 200px;
+  height: 2px;
+  background: #ffffff10;
+  border-radius: 1px;
+  margin-top: 2rem;
+  overflow: hidden;
+}
+
+.loading-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #00E5FF, #7B2FFF);
+  border-radius: 1px;
+  animation: loading-progress 1.8s ease-in-out forwards;
+}
+
+@keyframes loading-progress {
+  0% { width: 0%; }
+  50% { width: 70%; }
+  100% { width: 100%; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { text-shadow: 0 0 20px rgba(0, 229, 255, 0.3), 0 0 40px rgba(0, 229, 255, 0.1); }
+  50% { text-shadow: 0 0 30px rgba(0, 229, 255, 0.6), 0 0 60px rgba(0, 229, 255, 0.2); }
+}
+
+/* ========== GLOW TEXT ========== */
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(0, 229, 255, 0.4), 0 0 40px rgba(0, 229, 255, 0.1);
+}
+
+/* ========== TYPING CURSOR ========== */
+
+.typing-cursor {
+  display: inline-block;
+  width: 3px;
+  height: 1.1em;
+  background: #00E5FF;
+  margin-left: 4px;
+  animation: blink 0.8s step-end infinite;
+  vertical-align: text-bottom;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ========== PARTICLE CANVAS ========== */
+
+.particle-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ========== SCROLL INDICATOR ========== */
+
+.scroll-indicator {
+  animation: scroll-bounce 2s ease-in-out infinite;
+}
+
+@keyframes scroll-bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.6; }
+  50% { transform: translateX(-50%) translateY(8px); opacity: 1; }
+}
+
+/* ========== PROGRESS BAR ========== */
+
+.progress-bar-fill {
+  background: linear-gradient(90deg, #00E5FF, #7B2FFF);
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+/* ========== MASONRY GRID ========== */
+
+.masonry-grid {
+  columns: 3;
+  column-gap: 1.5rem;
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .masonry-grid { columns: 2; }
+}
+
+@media (max-width: 640px) {
+  .masonry-grid { columns: 1; }
+}
+
+/* ========== TIMELINE ========== */
+
+.timeline-line {
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #00E5FF, #7B2FFF, transparent);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #0B0B0B;
+  border: 2px solid #00E5FF;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.4);
+  z-index: 1;
+}
+
+/* ========== SECTION DIVIDER ========== */
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.15), transparent);
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+/* ========== MAP ========== */
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ffffff10;
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: grayscale(100%) invert(92%) contrast(83%) brightness(80%);
+}
+
+/* ========== CARD SPOTLIGHT ========== */
+
+.card-spotlight {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 0;
+}
+
+.card-spotlight-active { opacity: 1; }
+
+/* ========== MOBILE NAV ========== */
+
+.mobile-nav {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(11, 11, 11, 0.97);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+}
+
+/* ========== FLOATING CONTACT ========== */
+
+.floating-contact {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 50;
+}
+
+.floating-contact-pulse {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  background: #00E5FF;
+  opacity: 0;
+  animation: contact-pulse 2s ease-out infinite;
+}
+
+@keyframes contact-pulse {
+  0% { transform: scale(1); opacity: 0.4; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+  .cursor-glow { display: none; }
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Surya - Premium Graphic Design & Digital Art Portfolio. Showcasing futuristic brand systems, minimalist editorial prints, 3D CGI designs, and high-fidelity UI/UX layouts.">
+  <title>Surya | Graphic Design & Art Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Dynamic Glowing Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  
+  <!-- Mouse Tracking Light -->
+  <div class="mouse-glow" id="mouse-glow"></div>
+
+  <!-- Header Navigation -->
+  <header id="header">
+    <a href="#" class="logo">
+      <span></span> SURYA
+    </a>
+    
+    <button class="menu-btn" id="menu-btn" aria-label="Toggle Navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-tag">
+      <span></span> Available for new projects
+    </div>
+    <h1>Shaping concepts into <br><span class="gradient-text">visual experiences.</span></h1>
+    <p>A multidisciplinary graphic designer and digital artist specializing in brand identity, editorial layouts, 3D abstract CGI, and polished user interfaces.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">
+        Explore Portfolio
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+      <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+    </div>
+    
+    <a href="#work" class="scroll-indicator" aria-label="Scroll down">
+      <span>Scroll</span>
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </a>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="work">
+    <div class="section-header reveal">
+      <span class="section-subtitle">Selected Work</span>
+      <h2 class="section-title">Creative Showcase</h2>
+    </div>
+    
+    <!-- Portfolio Filters -->
+    <div class="portfolio-filters reveal">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="branding">Branding</button>
+      <button class="filter-btn" data-filter="editorial">Editorial</button>
+      <button class="filter-btn" data-filter="3d">3D & CGI</button>
+      <button class="filter-btn" data-filter="uiux">UI/UX</button>
+    </div>
+    
+    <!-- Portfolio Grid -->
+    <div class="portfolio-grid reveal">
+      
+      <!-- Card 1: Cyberpunk Brand -->
+      <div class="portfolio-card" data-category="branding" data-index="0">
+        <div class="card-img-wrapper">
+          <img src="assets/cyberpunk_brand.jpg" alt="Cyberpunk Brand Identity Concept" loading="lazy">
+          <div class="card-overlay">
+            <span class="card-category">Branding</span>
+            <h3 class="card-title">Cyberpunk Brand System</h3>
+            <p class="card-desc">A futuristic brand identity package featuring high-contrast neon orange and cyan assets, customized futuristic logotypes, and digital stationery mockups.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-category">Branding</span>
+          <h3 class="card-title">Cyberpunk Brand System</h3>
+        </div>
+      </div>
+      
+      <!-- Card 2: Minimalist Editorial -->
+      <div class="portfolio-card" data-category="editorial" data-index="1">
+        <div class="card-img-wrapper">
+          <img src="assets/editorial_layout.jpg" alt="Minimalist Editorial Magazine Layout" loading="lazy">
+          <div class="card-overlay">
+            <span class="card-category">Editorial</span>
+            <h3 class="card-title">Minimalist Editorial</h3>
+            <p class="card-desc">A high-end print design project combining modern, elegant serif typography with ample negative space and expressive editorial fashion imagery.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-category">Editorial</span>
+          <h3 class="card-title">Minimalist Editorial</h3>
+        </div>
+      </div>
+      
+      <!-- Card 3: 3D Abstract -->
+      <div class="portfolio-card" data-category="3d" data-index="2">
+        <div class="card-img-wrapper">
+          <img src="assets/abstract_geometry.jpg" alt="Abstract 3D Geometric Digital Poster" loading="lazy">
+          <div class="card-overlay">
+            <span class="card-category">3D & CGI</span>
+            <h3 class="card-title">Abstract 3D Geometry</h3>
+            <p class="card-desc">A digital artwork series experimenting with iridescent textures, volumetric ray-tracing, and soft floating glass components.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-category">3D & CGI</span>
+          <h3 class="card-title">Abstract 3D Geometry</h3>
+        </div>
+      </div>
+      
+      <!-- Card 4: Eco Cosmetics -->
+      <div class="portfolio-card" data-category="branding" data-index="3">
+        <div class="card-img-wrapper">
+          <img src="assets/organic_packaging.jpg" alt="Minimalist Sustainable Packaging" loading="lazy">
+          <div class="card-overlay">
+            <span class="card-category">Branding</span>
+            <h3 class="card-title">Eco-Friendly Cosmetics</h3>
+            <p class="card-desc">Minimalist cosmetics packaging identity incorporating matte organic materials, earth-toned containers, and clean sans-serif layouts.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-category">Branding</span>
+          <h3 class="card-title">Eco-Friendly Cosmetics</h3>
+        </div>
+      </div>
+      
+      <!-- Card 5: Smart Mobile Hub -->
+      <div class="portfolio-card" data-category="uiux" data-index="4">
+        <div class="card-img-wrapper">
+          <img src="assets/mobile_dashboard.jpg" alt="Smart Home Mobile App Dashboard" loading="lazy">
+          <div class="card-overlay">
+            <span class="card-category">UI/UX</span>
+            <h3 class="card-title">Smart Home Mobile Hub</h3>
+            <p class="card-desc">A sleek dark mode dashboard UI highlighting transparent glassmorphism widgets, custom radial temperature controls, and ambient glowing highlights.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-category">UI/UX</span>
+          <h3 class="card-title">Smart Home Mobile Hub</h3>
+        </div>
+      </div>
+      
+      <!-- Card 6: Experimental Typography -->
+      <div class="portfolio-card" data-category="3d" data-index="5">
+        <div class="card-img-wrapper">
+          <img src="assets/typography_poster.jpg" alt="Vibrant Experimental Typography Poster" loading="lazy">
+          <div class="card-overlay">
+            <span class="card-category">3D & CGI</span>
+            <h3 class="card-title">Vibrant Neon Typography</h3>
+            <p class="card-desc">An experimental layout layout using heavy overlapping fonts on textured dark pulp paper with neon green and deep electric magenta accents.</p>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-category">3D & CGI</span>
+          <h3 class="card-title">Vibrant Neon Typography</h3>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About & Skills Section -->
+  <section id="about">
+    <div class="about-container">
+      <div class="about-intro reveal">
+        <span class="section-subtitle">A Bit About Me</span>
+        <h2 class="section-title" style="margin-bottom: 2rem;">Designing with intention, detail, and emotion.</h2>
+        <div class="about-text">
+          <p>I'm Surya, a multidisciplinary graphic designer and visual artist currently operating globally. Over the past 6 years, I've collaborated with fast-growing brands, design agencies, and tech startups to translate abstract goals into impactful aesthetics.</p>
+          <p>My work sits at the intersection of geometric layout logic, vibrant colors, and modern digital mediums. From creating identity guidelines that scale to sculpting iridescent 3D art pieces, I build design systems designed to captivate and endure.</p>
+        </div>
+        <a href="#contact" class="btn btn-secondary">Get in touch</a>
+      </div>
+      
+      <!-- Skills Cards -->
+      <div class="skills-grid reveal">
+        
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Comprehensive design systems, custom wordmarks, color palettes, and extensive brandbooks.</p>
+        </div>
+        
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5v-15z"/></svg>
+          </div>
+          <h3>Editorial Layout</h3>
+          <p>Print typography structure, high-end magazines, covers, layouts, and custom posters.</p>
+        </div>
+        
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <h3>3D & CGI</h3>
+          <p>Abstract art creations, iridescent material setups, volumetric lighting, and CGI assets.</p>
+        </div>
+        
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Clean application architectures, glassmorphism UI widgets, dark/light themes, and user flows.</p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact-container">
+      <div class="contact-info reveal">
+        <span class="section-subtitle">Let's Connect</span>
+        <h2>Have an idea in mind? Let's bring it to life.</h2>
+        <p>Whether you're looking to build a new brand identity from scratch, need custom 3D art assets, or just want to discuss layout grids over virtual coffee, feel free to drop a message!</p>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-item-text">
+              <span>Write an Email</span>
+              <a href="mailto:hello@antigravity.design">hello@antigravity.design</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="contact-item-text">
+              <span>Based In</span>
+              <p>San Francisco, CA / Remote</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Interactive Form -->
+      <form class="contact-form reveal" id="contact-form" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <input type="text" id="name" class="form-input" placeholder=" " required autocomplete="name">
+          <label for="name" class="form-label">Full Name</label>
+        </div>
+        
+        <div class="form-group">
+          <input type="email" id="email" class="form-input" placeholder=" " required autocomplete="email">
+          <label for="email" class="form-label">Email Address</label>
+        </div>
+        
+        <div class="form-group">
+          <textarea id="message" class="form-input form-textarea" placeholder=" " required></textarea>
+          <label for="message" class="form-label">Your Message</label>
+        </div>
+        
+        <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">
+          Send Message
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+        </button>
+        
+        <div class="form-success-msg" id="form-success-msg">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:1rem; color:var(--accent-cyan);"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <a href="#" class="logo"><span></span> SURYA</a>
+      <div class="footer-socials">
+        <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-link" aria-label="Dribbble">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.49-11.05 1-11.6 8.56"/></svg>
+        </a>
+        <a href="https://behance.net" target="_blank" rel="noopener" class="social-link" aria-label="Behance">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8m-8-3h8m-8 6h5"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+      <p class="copyright">&copy; 2026 Surya. Made with Antigravity. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal (Immersive Viewer) -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-btn lightbox-btn-prev" id="lightbox-prev" aria-label="Previous Project">&#8592;</button>
+    <button class="lightbox-btn lightbox-btn-next" id="lightbox-next" aria-label="Next Project">&#8594;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption">
+        <h3 id="lightbox-caption-title"></h3>
+        <p id="lightbox-caption-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
